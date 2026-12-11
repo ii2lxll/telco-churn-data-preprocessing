@@ -1,0 +1,5 @@
+.DS_Store
+~$*
+*.tmp
+*.sas7bdat
+*_master.csv
